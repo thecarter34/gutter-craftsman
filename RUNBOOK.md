@@ -1,8 +1,14 @@
 ---
-slug: gutter-craftsman
+workflow: v1
+name: Gutter Craftsman
+type: prospect
 status: MOCKED
-last_touched: 2026-11-10
+next: 'Mockup built in site/; no pitch drafted - decide: pitch or drop'
+blocker: none
+last_touched: '2026-11-10'
+repo: /workspace/clients/gutter-craftsman
 deploy: https://gutter-craftsman.pages.dev
+slug: gutter-craftsman
 ---
 
 # Gutter Craftsman — client record
